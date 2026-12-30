@@ -1,0 +1,23 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "github>wyrd-company/.github:renovate-config"
+  ],
+  "packageRules": [
+    {
+      "description": "Propose releases of what Iradesa maintains without waiting. Match names only Iradesa can publish, never source URLs: any publisher can claim ours.",
+      "matchPackageNames": [
+        "ghcr.io/iradesa/**",
+        "github.com/{Iradesa,iradesa}/**",
+        "https://github.com/{Iradesa,iradesa}/**"
+      ],
+      "minimumReleaseAge": null
+    },
+    {
+      "description": "The same for GitHub lookups, whose names have no host. Elsewhere, as on Docker Hub, a bare owner may be someone else.",
+      "matchDatasources": ["github-tags", "github-releases", "github-release-attachments", "github-digest"],
+      "matchPackageNames": ["{Iradesa,iradesa}/**"],
+      "minimumReleaseAge": null
+    }
+  ]
+}

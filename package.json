@@ -1,0 +1,8 @@
+{
+  "name": "iradesa-dot-github",
+  "private": true,
+  "packageManager": "pnpm@12.30.1",
+  "devDependencies": {
+    "renovate": "45.56.2"
+  }
+}
